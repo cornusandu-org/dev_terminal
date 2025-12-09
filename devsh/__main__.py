@@ -15,6 +15,7 @@ stdout_que_loc = threading.RLock()
 ready = True
 ready_l = threading.RLock()
 
+
 def command_executer():
     global ready, ready_l, command_que, stdout_que, command_que_loc, stdout_que_loc
     with ready_l:
@@ -25,12 +26,12 @@ def command_executer():
             try:
                 with ready_l:
                     ready = False
-                
+
                 cmd = command_que.popleft()
                 file_logger.dev(f"Executing: {cmd}")
-                
+
                 try:
-                    PATH = os.environ['PATH']
+                    PATH = os.environ["PATH"]
                 except BaseException as e:
                     logger.exception("An error occured", e)
 
@@ -43,6 +44,7 @@ def command_executer():
                 time.sleep(0.3)
                 pass
         time.sleep(0.01)
+
 
 def output_service():
     global ready, ready_l, command_que, stdout_que, command_que_loc, stdout_que_loc
@@ -65,23 +67,27 @@ def output_service():
                 pass
         time.sleep(0.01)
 
+
 def main():
     global ready, ready_l, command_que, stdout_que, command_que_loc, stdout_que_loc
-    threading.Thread(target=command_executer, daemon=True, name="execute service").start()
+    threading.Thread(
+        target=command_executer, daemon=True, name="execute service"
+    ).start()
     threading.Thread(target=output_service, daemon=True, name="output service").start()
 
     while True:
         cmd = input("> ")
         with command_que_loc:
             command_que.append(cmd)
-        
+
         while len(stdout_que) > 0 or len(command_que) > 0:
             time.sleep(0.01)
 
         while not ready:
             time.sleep(0.01)
-        
+
         time.sleep(0.1)
+
 
 if __name__ == "__main__":
     logger.info("App started.")

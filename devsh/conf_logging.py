@@ -14,22 +14,23 @@ log_file = parent_path / LOGFILE
 # ----------------------------
 
 COLOR_MAP = {
-    "DEV":      ANSII.CYAN,  # Cyan
-    "DEBUG":    ANSII.BLUE,  # Blue
-    "INFO":     ANSII.GREEN,  # Green
-    "WARNING":  ANSII.YELLOW,  # Yellow
-    "ERROR":    ANSII.RED,  # Red
+    "DEV": ANSII.CYAN,  # Cyan
+    "DEBUG": ANSII.BLUE,  # Blue
+    "INFO": ANSII.GREEN,  # Green
+    "WARNING": ANSII.YELLOW,  # Yellow
+    "ERROR": ANSII.RED,  # Red
     "CRITICAL": ANSII.MAGENTA,  # Magenta
 }
 RESET = __import__("colorama").Style.RESET_ALL
 BOLD = __import__("colorama").Style.BRIGHT
+
 
 class CustomFormatter(logging.Formatter):
     def formatTime(self, record, datefmt=None):
         t = time.localtime(record.created)
         minutes = f"{t.tm_min:02d}"
         seconds = f"{t.tm_sec:02d}"
-        millis  = f"{int((record.created % 1) * 1000):03d}"
+        millis = f"{int((record.created % 1) * 1000):03d}"
         return f"{minutes}.{seconds},{millis}"
 
     def format(self, record):
@@ -81,12 +82,14 @@ logger = logging.getLogger()
 DEV_LEVEL = 5
 logging.addLevelName(DEV_LEVEL, "DEV")
 
+
 def dev(self, msg, *args, **kwargs):
     if self.isEnabledFor(DEV_LEVEL):
         self._log(DEV_LEVEL, msg, args, **kwargs)
 
+
 logging.Logger.dev = dev
-logger.setLevel('DEBUG')
+logger.setLevel("DEBUG")
 
 
 # ----------------------------------------------------
@@ -95,15 +98,13 @@ logger.setLevel('DEBUG')
 
 # Console handler (colored)
 console = logging.StreamHandler(sys.stdout)
-console.setLevel('DEBUG')
+console.setLevel("DEBUG")
 console.setFormatter(formatter)
 
 # File handler (no colors)
 file = logging.FileHandler(str(log_file))
 file.setLevel(DEV_LEVEL)
-file.setFormatter(
-    plain_formatter
-)
+file.setFormatter(plain_formatter)
 
 logger.addHandler(console)
 logger.addHandler(file)
