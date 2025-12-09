@@ -95,3 +95,92 @@
 [31.06,423] DEV in output service: Output: Executed
 [31.07,044] DEV in execute service: Executing: sd
 [31.07,054] DEV in output service: Output: Executed
+[04.19,155] INFO in MainThread: App started.
+[04.19,157] INFO in execute service: execute service started
+[04.19,157] INFO in output service: output service started
+[04.23,500] DEV in execute service: Executing: echo 'hi'
+[05.49,936] INFO in MainThread: App started.
+[05.49,938] INFO in execute service: execute service started
+[05.49,938] INFO in output service: output service started
+[05.52,419] DEV in execute service: Executing: echo hi
+[05.52,420] DEV in execute service: Output: b'hi\n'
+[05.52,730] DEV in output service: Output: b'hi\n'
+[07.28,153] INFO in MainThread: App started.
+[07.28,155] INFO in execute service: execute service started
+[07.28,155] INFO in output service: output service started
+[07.30,636] DEV in execute service: Executing: echo hi
+[07.30,638] DEV in execute service: Output: b'hi\n'
+[07.30,947] DEV in output service: Output: b'hi\n'
+[07.43,044] DEV in execute service: Executing: exi
+[07.43,736] ERROR in execute service: An error occured.
+Traceback (most recent call last):
+  File "/home/kali/projects/dev_terminal/devsh/__main__.py", line 37, in command_executer
+    if (path == _args[0]) or (_args[0] in os.listdir(path)):
+                                          ~~~~~~~~~~^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/c/Users/Bogdan/.dotnet/tools'
+[07.43,738] DEV in execute service: Output: b'hi\n'
+[07.43,985] DEV in output service: Output: b'hi\n'
+[07.47,397] DEV in execute service: Executing: 
+[07.47,397] ERROR in execute service: An error occured.
+Traceback (most recent call last):
+  File "/home/kali/projects/dev_terminal/devsh/__main__.py", line 37, in command_executer
+    if (path == _args[0]) or (_args[0] in os.listdir(path)):
+                ~~~~~^^^
+IndexError: list index out of range
+[07.47,397] DEV in execute service: Output: b'hi\n'
+[07.47,407] DEV in output service: Output: b'hi\n'
+[07.48,958] DEV in execute service: Executing: 
+[07.48,959] ERROR in execute service: An error occured.
+Traceback (most recent call last):
+  File "/home/kali/projects/dev_terminal/devsh/__main__.py", line 37, in command_executer
+    if (path == _args[0]) or (_args[0] in os.listdir(path)):
+                ~~~~~^^^
+IndexError: list index out of range
+[07.48,959] DEV in execute service: Output: b'hi\n'
+[07.48,968] DEV in output service: Output: b'hi\n'
+[07.50,830] DEV in execute service: Executing: exit
+[07.51,827] ERROR in execute service: An error occured.
+Traceback (most recent call last):
+  File "/home/kali/projects/dev_terminal/devsh/__main__.py", line 37, in command_executer
+    if (path == _args[0]) or (_args[0] in os.listdir(path)):
+                                          ~~~~~~~~~~^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/c/Users/Bogdan/.dotnet/tools'
+[07.51,827] DEV in execute service: Output: b'hi\n'
+[07.52,080] DEV in output service: Output: b'hi\n'
+[07.57,831] INFO in MainThread: App started.
+[07.57,833] INFO in execute service: execute service started
+[07.57,833] INFO in output service: output service started
+[07.59,384] DEV in execute service: Executing: exit
+[08.00,297] ERROR in execute service: An error occured.
+Traceback (most recent call last):
+  File "/home/kali/projects/dev_terminal/devsh/__main__.py", line 37, in command_executer
+    if (path == _args[0]) or (_args[0] in os.listdir(path)):
+                                          ~~~~~~~~~~^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/c/Users/Bogdan/.dotnet/tools'
+[11.12,799] INFO in MainThread: App started.
+[11.12,799] INFO in execute service: execute service started
+[11.12,800] INFO in output service: output service started
+[11.16,523] DEV in execute service: Executing: echo hi
+[11.16,523] DEV in execute service: Output: CompletedProcess(args=['/usr/bin/echo', 'hi'], returncode=0)
+[11.16,833] DEV in output service: Output: CompletedProcess(args=['/usr/bin/echo', 'hi'], returncode=0)
+[11.26,140] DEV in execute service: Executing: exit
+[11.26,211] DEV in execute service: Output: None: Command not found
+[11.26,460] DEV in output service: Output: None: Command not found
+[11.28,012] DEV in execute service: Executing: exit
+[11.28,044] DEV in execute service: Output: None: Command not found
+[11.28,332] DEV in output service: Output: None: Command not found
+[11.31,033] INFO in MainThread: App started.
+[11.31,034] INFO in execute service: execute service started
+[11.31,034] INFO in output service: output service started
+[11.32,275] DEV in execute service: Executing: exit
+[11.32,309] DEV in execute service: Output: None: Command not found
+[11.32,585] DEV in output service: Output: None: Command not found
+[11.34,137] DEV in execute service: Executing: exit
+[11.34,165] DEV in execute service: Output: None: Command not found
+[11.34,457] DEV in output service: Output: None: Command not found
+[11.42,717] INFO in MainThread: App started.
+[11.42,717] INFO in execute service: execute service started
+[11.42,718] INFO in output service: output service started
+[11.43,959] DEV in execute service: Executing: exit
+[11.44,148] DEV in execute service: Output: exit: Command not found
+[11.44,269] DEV in output service: Output: exit: Command not found
