@@ -1,0 +1,6 @@
+#!/usr/bin/bash
+
+source ./loadconf
+python3.14 -m venv .venv
+pip install uv
+uv sync

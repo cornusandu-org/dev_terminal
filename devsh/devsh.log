@@ -1,0 +1,97 @@
+[16.27,535] DEBUG in MainThread: App started.
+[16.47,515] DEBUG in MainThread: App started.
+[16.47,517] DEV in MainThread: Development mode enabled
+[19.48,574] DEBUG in MainThread: App started.
+[19.48,576] DEV in MainThread: Development mode enabled
+[20.37,199] DEBUG in MainThread: App started.
+[20.37,201] DEV in MainThread: Development mode enabled
+[20.37,201] INFO in execute_service: execute_service started
+[24.21,463] INFO in MainThread: App started.
+[24.21,465] DEV in MainThread: Development mode enabled
+[24.21,465] INFO in execute service: execute service started
+[24.21,466] INFO in output service: output service started
+[24.23,266] DEV in execute service: Executing: hi
+[24.33,217] INFO in MainThread: App started.
+[24.33,218] DEV in MainThread: Development mode enabled
+[24.33,219] INFO in execute service: execute service started
+[24.33,219] INFO in output service: output service started
+[24.34,419] DEV in execute service: Executing: hi
+[24.36,821] DEV in execute service: Executing: sd
+[25.21,059] INFO in MainThread: App started.
+[25.21,061] DEV in MainThread: Development mode enabled
+[25.21,062] INFO in execute service: execute service started
+[25.21,062] INFO in output service: output service started
+[26.24,408] INFO in MainThread: App started.
+[26.24,410] DEV in MainThread: Development mode enabled
+[26.24,410] INFO in execute service: execute service started
+[26.24,411] INFO in output service: output service started
+[26.29,685] DEV in execute service: Executing: as
+[26.29,995] DEV in output service: Output: Executed
+[26.32,477] DEV in execute service: Executing: asd
+[26.32,487] DEV in output service: Output: Executed
+[27.04,630] INFO in MainThread: App started.
+[27.04,634] DEV in MainThread: Development mode enabled
+[27.04,634] INFO in execute service: execute service started
+[27.04,634] INFO in output service: output service started
+[27.06,806] DEV in execute service: Executing: Hi!
+[27.07,116] DEV in output service: Output: Executed
+[27.15,821] INFO in MainThread: App started.
+[27.15,822] DEV in MainThread: Development mode enabled
+[27.15,823] INFO in execute service: execute service started
+[27.15,823] INFO in output service: output service started
+[27.17,064] DEV in execute service: Executing: Hi!
+[27.17,374] DEV in output service: Output: Executed
+[29.05,895] INFO in MainThread: App started.
+[29.05,897] DEV in MainThread: Development mode enabled
+[29.05,897] INFO in execute service: execute service started
+[29.05,897] INFO in output service: output service started
+[29.07,759] DEV in execute service: Executing: asd
+[29.07,759] DEV in output service: Output: Executed
+[29.08,700] DEV in execute service: Executing: asd
+[29.09,010] DEV in execute service: Executing: asd
+[29.09,010] DEV in output service: Output: Executed
+[29.09,020] DEV in output service: Output: Executed
+[29.09,951] DEV in execute service: Executing: asd
+[29.09,961] DEV in output service: Output: Executed
+[29.10,892] DEV in execute service: Executing: asd
+[29.10,902] DEV in output service: Output: Executed
+[29.12,143] DEV in execute service: Executing: sad
+[29.12,153] DEV in output service: Output: Executed
+[29.13,084] DEV in execute service: Executing: asd
+[29.13,093] DEV in output service: Output: Executed
+[29.13,714] DEV in execute service: Executing: asd
+[29.13,724] DEV in output service: Output: Executed
+[29.28,413] INFO in MainThread: App started.
+[29.28,415] DEV in MainThread: Development mode enabled
+[29.28,415] INFO in execute service: execute service started
+[29.28,415] INFO in output service: output service started
+[29.30,277] DEV in execute service: Executing: hi
+[29.30,587] DEV in output service: Output: Executed
+[29.38,765] INFO in MainThread: App started.
+[29.38,766] DEV in MainThread: Development mode enabled
+[29.38,767] INFO in execute service: execute service started
+[29.38,767] INFO in output service: output service started
+[29.40,008] DEV in execute service: Executing: hi
+[29.40,318] DEV in output service: Output: Executed
+[30.40,693] INFO in MainThread: App started.
+[30.40,695] DEV in MainThread: Development mode enabled
+[30.40,695] INFO in execute service: execute service started
+[30.40,695] INFO in output service: output service started
+[30.41,936] DEV in execute service: Executing: h
+[30.42,247] DEV in output service: Output: Executed
+[31.01,106] INFO in MainThread: App started.
+[31.01,108] DEV in MainThread: Development mode enabled
+[31.01,108] INFO in execute service: execute service started
+[31.01,108] INFO in output service: output service started
+[31.02,349] DEV in execute service: Executing: hi
+[31.02,659] DEV in output service: Output: Executed
+[31.04,211] DEV in execute service: Executing: hi
+[31.04,221] DEV in output service: Output: Executed
+[31.05,152] DEV in execute service: Executing: hi
+[31.05,161] DEV in output service: Output: Executed
+[31.05,782] DEV in execute service: Executing: sd
+[31.05,792] DEV in output service: Output: Executed
+[31.06,413] DEV in execute service: Executing: sd
+[31.06,423] DEV in output service: Output: Executed
+[31.07,044] DEV in execute service: Executing: sd
+[31.07,054] DEV in output service: Output: Executed
